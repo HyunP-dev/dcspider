@@ -1,7 +1,8 @@
+import datetime
+from typing import Generator, NamedTuple
+
 import requests
 from bs4 import BeautifulSoup
-import datetime
-from typing import NamedTuple, Generator
 
 
 class Post(NamedTuple):

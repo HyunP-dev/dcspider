@@ -1,5 +1,6 @@
-import dcspider
 import unittest
+
+import dcspider
 
 
 class Test_GetPosts(unittest.TestCase):
